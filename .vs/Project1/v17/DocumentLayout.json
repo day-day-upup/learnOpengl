@@ -5,6 +5,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{1B8F5EE6-7923-4D8A-A274-948A549E19D7}|Project1\\Project1.vcxproj|D:\\opengl\\learnOpengl\\Project1\\Project1\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{1B8F5EE6-7923-4D8A-A274-948A549E19D7}|Project1\\Project1.vcxproj|solutionrelative:Project1\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B8F5EE6-7923-4D8A-A274-948A549E19D7}|Project1\\Project1.vcxproj|D:\\opengl\\learnOpengl\\Project1\\Project1\\FileName.text||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{1B8F5EE6-7923-4D8A-A274-948A549E19D7}|Project1\\Project1.vcxproj|solutionrelative:Project1\\FileName.text||{8B382828-6202-11D1-8870-0000F87579D2}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,8 +18,20 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FileName.text",
+              "DocumentMoniker": "D:\\opengl\\learnOpengl\\Project1\\Project1\\FileName.text",
+              "RelativeDocumentMoniker": "Project1\\FileName.text",
+              "ToolTip": "D:\\opengl\\learnOpengl\\Project1\\Project1\\FileName.text",
+              "RelativeToolTip": "Project1\\FileName.text",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAgwI4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-05T14:13:41.966Z"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -24,7 +40,7 @@
               "RelativeDocumentMoniker": "Project1\\main.cpp",
               "ToolTip": "D:\\opengl\\learnOpengl\\Project1\\Project1\\main.cpp",
               "RelativeToolTip": "Project1\\main.cpp",
-              "ViewState": "AgIAAHsAAAAAAAAAAAAAAGYAAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-10-27T14:42:45.615Z",
               "EditorCaption": ""
